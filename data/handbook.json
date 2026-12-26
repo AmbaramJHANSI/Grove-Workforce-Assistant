@@ -1,0 +1,78 @@
+{
+  "version": "2026.2",
+  "scope": "Fictional Hyderabad office",
+  "entries": [
+    {
+      "id": "H01",
+      "title": "Annual leave",
+      "keywords": "holiday vacation pto time off days",
+      "text": "Full-time employees receive 18 paid annual leave days per calendar year. Request approval from your manager at least five working days in advance."
+    },
+    {
+      "id": "H02",
+      "title": "Sick leave",
+      "keywords": "ill illness medical unwell fever sickness",
+      "text": "Employees have 10 sick days each year. Notify your manager before the shift if possible."
+    },
+    {
+      "id": "H03",
+      "title": "Remote work",
+      "keywords": "hybrid wfh home office onsite",
+      "text": "The Hyderabad team works in the office Tuesday through Thursday. Remote work on Monday and Friday needs manager approval."
+    },
+    {
+      "id": "H04",
+      "title": "Learning budget",
+      "keywords": "training allowance reimbursement education certification courses course fees tuition",
+      "text": "Employees can claim up to ₹20,000 per financial year for approved training. Obtain written approval before purchase and submit the receipt within 30 days."
+    },
+    {
+      "id": "H05",
+      "title": "Travel expenses",
+      "keywords": "trip taxi hotel reimbursement",
+      "text": "Submit business travel receipts within 14 days of returning. Finance reviews claims after manager approval."
+    },
+    {
+      "id": "H06",
+      "title": "New parent leave",
+      "keywords": "parental maternity paternity adoption childbirth",
+      "text": "New parents can request 20 paid caregiver days within six months of birth or adoption. Ask People Operations about additional entitlements."
+    },
+    {
+      "id": "H07",
+      "title": "Equipment support",
+      "keywords": "laptop broken device repair replacement hardware",
+      "text": "Report damaged equipment through IT Service Desk. Include the asset tag and request a loaner if work is blocked."
+    },
+    {
+      "id": "H08",
+      "title": "Employee referrals",
+      "keywords": "refer candidate vacancy referral hiring",
+      "text": "Submit the job ID and candidate consent through the referral portal before the candidate applies. Recruiting confirms eligibility."
+    },
+    {
+      "id": "H09",
+      "title": "Performance reviews",
+      "keywords": "appraisal feedback review cycle",
+      "text": "Formal reviews take place in June and December. Share a self-assessment with your manager one week before the review."
+    },
+    {
+      "id": "H10",
+      "title": "Payroll documents",
+      "keywords": "payslip pay slip salary slip tax form",
+      "text": "Open Payroll → Documents to download a monthly payslip. Report discrepancies to Payroll through a private ticket."
+    },
+    {
+      "id": "H11",
+      "title": "Time off in lieu",
+      "keywords": "comp off compensatory overtime weekend work",
+      "text": "For approved weekend work, record hours and request compensatory time within seven days. Use approved time within 60 days."
+    },
+    {
+      "id": "H12",
+      "title": "Conference travel",
+      "keywords": "conference event registration",
+      "text": "Get manager and department head approval before booking a conference. Charge registration to the team events budget. Travel receipts follow H05."
+    }
+  ]
+}

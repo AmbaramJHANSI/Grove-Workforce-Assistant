@@ -1,0 +1,26 @@
+OK How much annual leave do I get? H01 H01
+OK What is the notice period for vacation? H01 H01
+OK I need paid time off H01 H01
+OK Can I use PTO? H01 H01
+OK I'm unwell today H02 H02
+OK Who should I tell when sick? H02 H02
+OK How many sick leave days? H02 H02
+MISS I have a fever H02 None
+OK WFH on Fridays? H03 H03
+OK When can I work from home? H03 H03
+OK Which days must I be onsite? H03 H03
+OK Can I work remotely? H03 H03
+OK Training allowance H04 H04
+OK How much is my learning budget? H04 H04
+OK Will you reimburse a certification? H04 H04
+MISS How do I claim course fees? H04 None
+OK Taxi receipts H05 H05
+OK Travel reimbursement deadline? H05 H05
+OK Business trip costs H05 H05
+OK Can I expense my hotel? H05 H05
+OK What is my salary? None None
+MISS How many leave days do I have left? None H01
+MISS Office lunch menu None H03
+OK What's the weather? None None
+MISS When is the next office party? None H03
+20 / 25

@@ -1,0 +1,164 @@
+{
+  "roles": {
+    "AI Engineer": [
+      "Python",
+      "REST",
+      "RAG",
+      "Model evaluation"
+    ],
+    "Backend Engineer": [
+      "Java",
+      "SQL",
+      "REST",
+      "Redis"
+    ],
+    "Data Analyst": [
+      "SQL",
+      "Python",
+      "Data visualization"
+    ],
+    "Data Engineer": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Docker"
+    ],
+    "ML Engineer": [
+      "Python",
+      "SQL",
+      "Model evaluation",
+      "Docker",
+      "Monitoring"
+    ],
+    "Platform Engineer": [
+      "REST",
+      "Docker",
+      "Monitoring",
+      "CI/CD"
+    ]
+  },
+  "courses": {
+    "rag": [
+      "Search and retrieval with embeddings",
+      "RAG",
+      4
+    ],
+    "eval": [
+      "Testing LLM answers",
+      "Model evaluation",
+      3
+    ],
+    "redis": [
+      "Caching for Java services",
+      "Redis",
+      2
+    ],
+    "viz": [
+      "Dashboards in Python",
+      "Data visualization",
+      5
+    ],
+    "api": [
+      "Designing REST APIs",
+      "REST",
+      3
+    ],
+    "java": [
+      "Java fundamentals",
+      "Java",
+      6
+    ],
+    "python": [
+      "Python for automation",
+      "Python",
+      4
+    ],
+    "sql": [
+      "Querying relational data",
+      "SQL",
+      4
+    ],
+    "etl": [
+      "Build a daily warehouse pipeline",
+      "ETL",
+      5
+    ],
+    "containers": [
+      "Package a service in Docker",
+      "Docker",
+      3
+    ],
+    "metrics": [
+      "Service metrics and alerts",
+      "Monitoring",
+      4
+    ],
+    "ci": [
+      "Automate build and release checks",
+      "CI/CD",
+      3
+    ]
+  },
+  "people": {
+    "mira": {
+      "name": "Mira Rao",
+      "role": "Software Engineer",
+      "skills": [
+        "Java",
+        "REST",
+        "SQL",
+        "Python"
+      ]
+    },
+    "arjun": {
+      "name": "Arjun Das",
+      "role": "Data Analyst",
+      "skills": [
+        "Python",
+        "SQL",
+        "Data visualization",
+        "Model evaluation"
+      ]
+    },
+    "sana": {
+      "name": "Sana Ali",
+      "role": "Backend Engineer",
+      "skills": [
+        "Java",
+        "SQL",
+        "REST",
+        "Redis",
+        "Docker"
+      ]
+    },
+    "dev": {
+      "name": "Dev Shah",
+      "role": "Graduate Trainee",
+      "skills": [
+        "Python"
+      ]
+    }
+  },
+  "requires": {
+    "rag": [
+      "Python",
+      "REST"
+    ],
+    "eval": [
+      "Python"
+    ],
+    "viz": [
+      "Python"
+    ],
+    "redis": [
+      "Java"
+    ],
+    "etl": [
+      "SQL",
+      "Python"
+    ],
+    "ci": [
+      "Docker"
+    ]
+  }
+}
